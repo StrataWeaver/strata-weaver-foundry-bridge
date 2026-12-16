@@ -4,8 +4,9 @@ This is the official companion module for **Strata Weaver**, the ultimate worldb
 
 ## Features
 
-* **Export Landmarks:** Seamlessly export your Foundry VTT Scene, Map Notes (Pins), and linked Journal Entries into a single, unified JSON package ready to be imported into Strata Weaver.
+* **Export Landmarks:** Seamlessly export your Foundry VTT Scene, Map Notes (Pins), and linked Journal Entries into a single, unified JSON package ready to be imported into Strata Weaver (with Foundry v14 multi-level Scene awareness).
 * **Paste Daily Log:** Bring your Strata Weaver simulations directly into your Foundry VTT chat. Paste the daily weather forecast, tactical overview, and ecosystem events with a single click, perfectly formatted to match the Strata Weaver aesthetic.
+* **GM-Only Controls & Pop-out Support:** The control panel appears exclusively for Game Masters (both in the sidebar and in v14 pop-out ChatLog windows), while posted Daily Logs remain visible to all players.
 
 ## How to Use
 
@@ -23,5 +24,5 @@ This is the official companion module for **Strata Weaver**, the ultimate worldb
 
 ## Compatibility
 
-* **Foundry VTT:** Version 12+ (Verified for v13)
-* **Strata Weaver:** v1.0.0-beta or higher.
+* **Foundry VTT:** Version 12+ (Verified for v12, v13 & v14)
+* **Strata Weaver:** v1.0.0 or higher.
